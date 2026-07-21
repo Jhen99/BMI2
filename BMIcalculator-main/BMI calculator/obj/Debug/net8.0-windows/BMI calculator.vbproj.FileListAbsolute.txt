@@ -1,0 +1,16 @@
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\bin\Debug\net8.0-windows\BMI calculator.exe
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\bin\Debug\net8.0-windows\BMI calculator.deps.json
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\bin\Debug\net8.0-windows\BMI calculator.runtimeconfig.json
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\bin\Debug\net8.0-windows\BMI calculator.dll
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\bin\Debug\net8.0-windows\BMI calculator.pdb
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\BMI_calculator.Form1.resources
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\BMI calculator.vbproj.GenerateResource.cache
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\BMI calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\BMI calculator.AssemblyInfoInputs.cache
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\BMI calculator.AssemblyInfo.vb
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\BMI calculator.vbproj.CoreCompileInputs.cache
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\BMI calculator.dll
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\refint\BMI calculator.dll
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\BMI calculator.pdb
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\BMI calculator.genruntimeconfig.cache
+C:\Users\jhenj\OneDrive\Desktop\BMIcalculator-main\BMI calculator\obj\Debug\net8.0-windows\ref\BMI calculator.dll
